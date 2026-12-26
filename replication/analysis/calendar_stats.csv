@@ -1,0 +1,13 @@
+build,dataset,pattern,median_span,positive,matches,groups
+16,pool,Donor,46.0,44,196,96
+16,pool,Dense,12.0,40,116,96
+16,pool,Monthly,336.0,36,44,96
+16,park,Donor,21.0,36,332,96
+16,park,Dense,12.0,40,280,96
+16,park,Monthly,336.0,44,376,96
+17,pool,Donor,46.0,44,196,96
+17,pool,Dense,12.0,40,116,96
+17,pool,Monthly,336.0,36,44,96
+17,park,Donor,21.0,36,332,96
+17,park,Dense,12.0,40,280,96
+17,park,Monthly,336.0,44,376,96

@@ -1,0 +1,30 @@
+{
+  "fixtures": 800,
+  "cases": 48,
+  "comparisons": 288,
+  "visibility": {
+    "order": [
+      "batch_before",
+      "loop_first",
+      "loop_second_after_insert",
+      "batch_after",
+      "next_transaction"
+    ],
+    "counts": {
+      "READ COMMITTED": [
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "REPEATABLE READ": [
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  }
+}

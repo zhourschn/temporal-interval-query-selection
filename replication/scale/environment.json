@@ -1,0 +1,20 @@
+{
+  "postgres": "PostgreSQL 16.2 on x86_64-pc-mingw64, compiled by gcc.exe (x86_64-posix-seh-rev2, Built by MinGW-W64 project) 12.2.0, 64-bit",
+  "driver": "3.3.11",
+  "libpq": 180004,
+  "os": "Windows-11-10.0.26300-SP0",
+  "py": "3.12.5 (tags/v3.12.5:ff3bc82, Aug  6 2024, 20:45:27) [MSC v.1940 64 bit (AMD64)]",
+  "cpu": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+  "threads": 28,
+  "ram": 34193530880,
+  "config": {
+    "autovacuum": "off",
+    "block_size": "8192",
+    "jit": "off",
+    "max_parallel_workers_per_gather": "0",
+    "plan_cache_mode": "auto",
+    "random_page_cost": "4",
+    "shared_buffers": "16384",
+    "work_mem": "4096"
+  }
+}

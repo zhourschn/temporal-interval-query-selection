@@ -1,0 +1,570 @@
+{
+  "10.1109/icsme46990.2020.00016": {
+    "title": [
+      "Database-Access Performance Antipatterns in Database-Backed Web Applications"
+    ],
+    "DOI": "10.1109/icsme46990.2020.00016",
+    "issued": null,
+    "published": {
+      "date-parts": [
+        [
+          2020,
+          9
+        ]
+      ]
+    },
+    "container-title": [
+      "2020 IEEE International Conference on Software Maintenance and Evolution (ICSME)"
+    ],
+    "page": "58-69",
+    "volume": null,
+    "issue": null,
+    "authors": [
+      "Shao",
+      "Qiu",
+      "Yu",
+      "Yang",
+      "Jin",
+      "Xie",
+      "Wu"
+    ]
+  },
+  "10.14778/1453856.1453975": {
+    "title": [
+      "Rewriting procedures for batched bindings"
+    ],
+    "DOI": "10.14778/1453856.1453975",
+    "issued": {
+      "date-parts": [
+        [
+          2008,
+          8
+        ]
+      ]
+    },
+    "published": null,
+    "container-title": [
+      "Proceedings of the VLDB Endowment"
+    ],
+    "page": "1107-1123",
+    "volume": "1",
+    "issue": "1",
+    "authors": [
+      "Guravannavar",
+      "Sudarshan"
+    ]
+  },
+  "10.1145/2213836.2213852": {
+    "title": [
+      "Holistic optimization by prefetching query results"
+    ],
+    "DOI": "10.1145/2213836.2213852",
+    "issued": null,
+    "published": {
+      "date-parts": [
+        [
+          2012,
+          5,
+          20
+        ]
+      ]
+    },
+    "container-title": [
+      "Proceedings of the 2012 ACM SIGMOD International Conference on Management of Data"
+    ],
+    "page": "133-144",
+    "volume": null,
+    "issue": null,
+    "authors": [
+      "Ramachandra",
+      "Sudarshan"
+    ]
+  },
+  "10.1145/2491956.2462180": {
+    "title": [
+      "Optimizing database-backed applications with query synthesis"
+    ],
+    "DOI": "10.1145/2491956.2462180",
+    "issued": {
+      "date-parts": [
+        [
+          2013,
+          6,
+          16
+        ]
+      ]
+    },
+    "published": null,
+    "container-title": [
+      "Proceedings of the 34th ACM SIGPLAN Conference on Programming Language Design and Implementation"
+    ],
+    "page": "3-14",
+    "volume": null,
+    "issue": null,
+    "authors": [
+      "Cheung",
+      "Solar-Lezama",
+      "Madden"
+    ]
+  },
+  "10.14778/2831360.2831362": {
+    "title": [
+      "Lightning fast and space efficient inequality joins"
+    ],
+    "DOI": "10.14778/2831360.2831362",
+    "issued": {
+      "date-parts": [
+        [
+          2015,
+          9
+        ]
+      ]
+    },
+    "published": null,
+    "container-title": [
+      "Proceedings of the VLDB Endowment"
+    ],
+    "page": "2074-2085",
+    "volume": "8",
+    "issue": "13",
+    "authors": [
+      "Khayyat",
+      "Lucia",
+      "Singh",
+      "Ouzzani",
+      "Papotti",
+      "Quiané-Ruiz",
+      "Tang",
+      "Kalnis"
+    ]
+  },
+  "10.1145/3514221.3517873": {
+    "title": [
+      "HINT: A Hierarchical Index for Intervals in Main Memory"
+    ],
+    "DOI": "10.1145/3514221.3517873",
+    "issued": {
+      "date-parts": [
+        [
+          2022,
+          6,
+          10
+        ]
+      ]
+    },
+    "published": null,
+    "container-title": [
+      "Proceedings of the 2022 International Conference on Management of Data"
+    ],
+    "page": "1257-1270",
+    "volume": null,
+    "issue": null,
+    "authors": [
+      "Christodoulou",
+      "Bouros",
+      "Mamoulis"
+    ]
+  },
+  "10.1145/1508244.1508275": {
+    "title": [
+      "Producing wrong data without doing anything obviously wrong!"
+    ],
+    "DOI": "10.1145/1508244.1508275",
+    "issued": {
+      "date-parts": [
+        [
+          2009,
+          3,
+          7
+        ]
+      ]
+    },
+    "published": null,
+    "container-title": [
+      "Proceedings of the 14th international conference on Architectural support for programming languages and operating systems"
+    ],
+    "page": "265-276",
+    "volume": null,
+    "issue": null,
+    "authors": [
+      "Mytkowicz",
+      "Diwan",
+      "Hauswirth",
+      "Sweeney"
+    ]
+  },
+  "10.1145/2464157.2464160": {
+    "title": [
+      "Rigorous benchmarking in reasonable time"
+    ],
+    "DOI": "10.1145/2464157.2464160",
+    "issued": {
+      "date-parts": [
+        [
+          2013,
+          6,
+          20
+        ]
+      ]
+    },
+    "published": null,
+    "container-title": [
+      "Proceedings of the 2013 international symposium on memory management"
+    ],
+    "page": "63-74",
+    "volume": null,
+    "issue": null,
+    "authors": [
+      "Kalibera",
+      "Jones"
+    ]
+  },
+  "10.1145/3448016.3452838": {
+    "title": [
+      "Bao: Making Learned Query Optimization Practical"
+    ],
+    "DOI": "10.1145/3448016.3452838",
+    "issued": {
+      "date-parts": [
+        [
+          2021,
+          6,
+          9
+        ]
+      ]
+    },
+    "page": "1275-1288",
+    "container-title": [
+      "Proceedings of the 2021 International Conference on Management of Data"
+    ],
+    "authors": [
+      "Marcus",
+      "Negi",
+      "Mao",
+      "Tatbul",
+      "Alizadeh",
+      "Kraska"
+    ]
+  },
+  "10.1145/3588963": {
+    "issue": "1",
+    "DOI": "10.1145/3588963",
+    "page": "1-25",
+    "title": [
+      "Kepler: Robust Learning for Parametric Query Optimization"
+    ],
+    "volume": "1",
+    "container-title": [
+      "Proceedings of the ACM on Management of Data"
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2023,
+          5,
+          26
+        ]
+      ]
+    },
+    "authors": [
+      "Doshi",
+      "Zhuang",
+      "Jain",
+      "Marcus",
+      "Huang",
+      "Altinbüken",
+      "Brevdo",
+      "Fraser"
+    ]
+  },
+  "10.14778/3494124.3494126": {
+    "issue": "3",
+    "DOI": "10.14778/3494124.3494126",
+    "page": "401-413",
+    "title": [
+      "Leveraging query logs and machine learning for parametric query optimization"
+    ],
+    "volume": "15",
+    "container-title": [
+      "Proceedings of the VLDB Endowment"
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021,
+          11
+        ]
+      ]
+    },
+    "authors": [
+      "Vaidya",
+      "Dutt",
+      "Narasayya",
+      "Chaudhuri"
+    ]
+  },
+  "10.14778/3583140.3583160": {
+    "issue": "6",
+    "DOI": "10.14778/3583140.3583160",
+    "page": "1466-1479",
+    "title": [
+      "Lero: A Learning-to-Rank Query Optimizer"
+    ],
+    "volume": "16",
+    "container-title": [
+      "Proceedings of the VLDB Endowment"
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2023,
+          2
+        ]
+      ]
+    },
+    "authors": [
+      "Zhu",
+      "Chen",
+      "Ding",
+      "Chen",
+      "Pfadler",
+      "Wu",
+      "Zhou"
+    ]
+  },
+  "10.1016/s0065-2458(08)60520-3": {
+    "title": [
+      "The Algorithm Selection Problem"
+    ],
+    "DOI": "10.1016/s0065-2458(08)60520-3",
+    "issued": {
+      "date-parts": [
+        [
+          1976
+        ]
+      ]
+    },
+    "page": "65-118",
+    "container-title": [
+      "Advances in Computers",
+      "Advances in Computers Volume 15"
+    ],
+    "authors": [
+      "Rice"
+    ]
+  },
+  "10.1609/aimag.v35i3.2460": {
+    "issue": "3",
+    "DOI": "10.1609/aimag.v35i3.2460",
+    "page": "48-60",
+    "title": [
+      "Algorithm Selection for Combinatorial Search Problems: A Survey"
+    ],
+    "volume": "35",
+    "container-title": [
+      "AI Magazine"
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2014,
+          9
+        ]
+      ]
+    },
+    "authors": [
+      "Kotthoff"
+    ]
+  },
+  "10.1145/3725309": {
+    "issue": "3",
+    "DOI": "10.1145/3725309",
+    "page": "1-27",
+    "title": [
+      "How Good are Learned Cost Models, Really? Insights from Query Optimization Tasks"
+    ],
+    "volume": "3",
+    "container-title": [
+      "Proceedings of the ACM on Management of Data"
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          6,
+          17
+        ]
+      ]
+    },
+    "authors": [
+      "Heinrich",
+      "Luthra",
+      "Wehrstein",
+      "Kornmayer",
+      "Binnig"
+    ]
+  },
+  "10.21105/joss.02232": {
+    "title": [
+      "policytree: Policy learning via doubly robust empirical welfare maximization over trees"
+    ],
+    "DOI": "10.21105/joss.02232",
+    "issued": {
+      "date-parts": [
+        [
+          2020,
+          6,
+          22
+        ]
+      ]
+    },
+    "page": "2232",
+    "container-title": [
+      "Journal of Open Source Software"
+    ],
+    "volume": "5",
+    "issue": "50",
+    "authors": [
+      "Sverdrup",
+      "Kanodia",
+      "Zhou",
+      "Athey",
+      "Wager"
+    ]
+  },
+  "10.1145/3514221.3526125": {
+    "title": [
+      "WeTune: Automatic Discovery and Verification of Query Rewrite Rules"
+    ],
+    "DOI": "10.1145/3514221.3526125",
+    "issued": {
+      "date-parts": [
+        [
+          2022,
+          6,
+          10
+        ]
+      ]
+    },
+    "page": "94-107",
+    "container-title": [
+      "Proceedings of the 2022 International Conference on Management of Data"
+    ],
+    "authors": [
+      "Wang",
+      "Zhou",
+      "Yang",
+      "Ding",
+      "Hu",
+      "Ding",
+      "Tang",
+      "Chen",
+      "Li"
+    ]
+  },
+  "10.14778/3611479.3611497": {
+    "issue": "11",
+    "DOI": "10.14778/3611479.3611497",
+    "page": "2911-2924",
+    "title": [
+      "QueryBooster: Improving SQL Performance Using Middleware Services for Human-Centered Query Rewriting"
+    ],
+    "volume": "16",
+    "container-title": [
+      "Proceedings of the VLDB Endowment"
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2023,
+          7
+        ]
+      ]
+    },
+    "authors": [
+      "Bai",
+      "Alsudais",
+      "Li"
+    ]
+  },
+  "10.1145/3786684": {
+    "issue": "1",
+    "DOI": "10.1145/3786684",
+    "page": "1-26",
+    "title": [
+      "GenRewrite: Query Rewriting via Large Language Models"
+    ],
+    "volume": "4",
+    "container-title": [
+      "Proceedings of the ACM on Management of Data"
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          4,
+          2
+        ]
+      ]
+    },
+    "authors": [
+      "Liu",
+      "Mozafari"
+    ]
+  },
+  "10.14778/3611540.3611544": {
+    "issue": "12",
+    "DOI": "10.14778/3611540.3611544",
+    "page": "3515-3527",
+    "title": [
+      "AutoSteer: Learned Query Optimization for Any SQL Database"
+    ],
+    "volume": "16",
+    "container-title": [
+      "Proceedings of the VLDB Endowment"
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2023,
+          8
+        ]
+      ]
+    },
+    "authors": [
+      "Anneser",
+      "Tatbul",
+      "Cohen",
+      "Xu",
+      "Pandian",
+      "Laptev",
+      "Marcus"
+    ]
+  },
+  "10.1561/1900000082": {
+    "issue": "4",
+    "DOI": "10.1561/1900000082",
+    "page": "250-310",
+    "title": [
+      "Learned Query Optimizers"
+    ],
+    "volume": "13",
+    "container-title": [
+      "Foundations and Trends in Databases"
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          9,
+          9
+        ]
+      ]
+    },
+    "authors": [
+      "Ding",
+      "Zhu",
+      "Zhou"
+    ]
+  }
+}

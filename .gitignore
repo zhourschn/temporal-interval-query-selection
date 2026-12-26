@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+replay/
+recomputed/
+recomputed_checks.json
+recomputed_forests.json
+rebuilt.json
+calendar_inputs/
+other16/
+other17/

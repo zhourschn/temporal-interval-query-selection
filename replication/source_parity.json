@@ -1,0 +1,18 @@
+{
+  "files": {
+    "service/time_utils.py": "bce945589d79d21b2da26a96720bc53743b54b7f63b81d212f60e8f89ad38882",
+    "service/booking_service.py": "6a937bd78ebd7998bd3869b311161dea3a26813304550ceca100a13ad947d2b6",
+    "crud/crud_booking.py": "1d4a2df6cefecc125755782c1d72b1c5a66c0ab140674a17a4afac756ac4a41a",
+    "api/v1/booking.py": "a24bbd94f794569c13b6bda1783312082160afea033315ea82e974808cbb865c"
+  },
+  "sqlalchemy": "2.0.59",
+  "asyncpg": "0.32.0",
+  "source_revision": "962811d00df3b71d48dea9d2df08aa027a75bf01",
+  "clock_cases": 1008,
+  "expansion_cases": 28,
+  "requests": 84,
+  "source_calls": 1932,
+  "matched_pairs": 1873,
+  "comparisons": 504,
+  "disagreements": 0
+}

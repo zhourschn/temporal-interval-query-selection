@@ -1,0 +1,3 @@
+# Auxiliary diagnostics
+
+Alongside the planned ablations, report a secondary replay comparator trained on the same training rows with per-action loss 0 for the fastest action (ties allowed) and 1 otherwise. Use the same greedy splitting procedure and hyperparameters. This tests the effect of the loss, not a competing database optimizer. The primary comparison is unchanged. Also tabulate amortization for one refresh per 32, 100, 1,000 or 10,000 requests under the designed mixture. The duration calculation uses the mean saved nanoseconds per block of the recorded block medians and the arithmetic mean one-time refresh duration. It is a scenario calculation, not an observed refresh schedule.

@@ -1,0 +1,74 @@
+{
+  "lock": "56c4f77e450bace040d5536fdc809850ada045c20ce62c988f88901ba6e45370",
+  "forests": "0743a390b1fe1847478da61c5828b82b120013470823189a8aa6240e7afba3ef",
+  "pilot": false,
+  "driver": "3.3.11",
+  "engine": "PostgreSQL 17.12 on x86_64-windows, compiled by msvc-19.44.35229, 64-bit",
+  "pool": {
+    "eligible": 109,
+    "records": 9074,
+    "sites": 140,
+    "horizon": 2120,
+    "one_day": 9074,
+    "adjusted": 0,
+    "source": {
+      "source": [
+        "data.winnipeg.ca",
+        "j4s8-s9ap",
+        "center,item_name,start_date,end_date,start_time,end_time,activity_status",
+        null
+      ],
+      "retrieved": 9076,
+      "excluded": {
+        "cancel": 2
+      },
+      "retained": 9074,
+      "places": 140,
+      "begin": "2014-10-07",
+      "end": "2020-07-26",
+      "duplicate_tuples": 0,
+      "sha256": "2d8403938b618ded1622bcdaf915dd4c5a0d6169f59a40550316c34aae56074e",
+      "statuses": {
+        "": 8923,
+        "Closed": 72,
+        "Cancelled": 2,
+        "Open": 79
+      }
+    },
+    "refresh_ns": 7576400,
+    "mean_duration": 1.0,
+    "blocks": 288,
+    "timings": 10368
+  },
+  "park": {
+    "eligible": 156,
+    "records": 78998,
+    "sites": 384,
+    "horizon": 3653,
+    "one_day": 78487,
+    "adjusted": 0,
+    "source": {
+      "source": [
+        "data.cityofchicago.org",
+        "pk66-w54g",
+        "park_number,reservation_start_date,reservation_end_date",
+        "permit_status='Approved' AND reservation_start_date >= '2016-01-01T00:00:00.000' AND reservation_start_date < '2026-01-01T00:00:00.000'"
+      ],
+      "retrieved": 79017,
+      "excluded": {
+        "missing_site": 19
+      },
+      "retained": 78998,
+      "places": 384,
+      "begin": "2016-01-01",
+      "end": "2025-12-31",
+      "duplicate_tuples": 41761,
+      "sha256": "f3f093327196114b620e27d37d9a1715e3546ec83f500213e33724a0881bad22",
+      "statuses": {}
+    },
+    "refresh_ns": 183145100,
+    "mean_duration": 1.0076584217321958,
+    "blocks": 288,
+    "timings": 10368
+  }
+}

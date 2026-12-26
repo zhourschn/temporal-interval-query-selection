@@ -1,0 +1,25 @@
+{
+  "geometry_tests": 7623,
+  "train": {
+    "blocks": 512,
+    "timings": 10752
+  },
+  "matched": {
+    "blocks": 384,
+    "timings": 9216
+  },
+  "scale": {
+    "blocks": 384,
+    "timings": 9216
+  },
+  "shift": {
+    "blocks": 384,
+    "timings": 9216
+  },
+  "transfer": {
+    "blocks": 384,
+    "timings": 9216
+  },
+  "lock": "56c4f77e450bace040d5536fdc809850ada045c20ce62c988f88901ba6e45370",
+  "transfer_matched_pairs": 384
+}

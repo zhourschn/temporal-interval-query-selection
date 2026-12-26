@@ -1,0 +1,114 @@
+[
+ [
+  "Shao S, Qiu Z, Yu X, Yang W, Jin G, Xie T, Wu X. Database-access performance antipatterns in database-backed web applications. In: IEEE International Conference on Software Maintenance and Evolution. 2020, 58–69.",
+  "10.1109/ICSME46990.2020.00016"
+ ],
+ [
+  "Guravannavar R, Sudarshan S. Rewriting procedures for batched bindings. Proceedings of the VLDB Endowment. 2008, 1(1), 1107–1123.",
+  "10.14778/1453856.1453975"
+ ],
+ [
+  "Ramachandra K, Sudarshan S. Holistic optimization by prefetching query results. In: ACM SIGMOD International Conference on Management of Data. 2012, 133–144.",
+  "10.1145/2213836.2213852"
+ ],
+ [
+  "Cheung A, Solar-Lezama A, Madden S. Optimizing database-backed applications with query synthesis. In: ACM SIGPLAN Conference on Programming Language Design and Implementation. 2013, 3–14.",
+  "10.1145/2491956.2462180"
+ ],
+ [
+  "Khayyat Z, Lucia W, Singh M, Ouzzani M, Papotti P, Quiané-Ruiz JA, Tang N, Kalnis P. Lightning fast and space efficient inequality joins. Proceedings of the VLDB Endowment. 2015, 8(13), 2074–2085.",
+  "10.14778/2831360.2831362"
+ ],
+ [
+  "Christodoulou G, Bouros P, Mamoulis N. HINT: A hierarchical index for intervals in main memory. In: International Conference on Management of Data. 2022, 1257–1270.",
+  "10.1145/3514221.3517873"
+ ],
+ [
+  "PostgreSQL Global Development Group. PostgreSQL 16 documentation. Range types, Section 8.17.",
+  "https://www.postgresql.org/docs/16/rangetypes.html"
+ ],
+ [
+  "PostgreSQL Global Development Group. PostgreSQL 16 documentation. Range and multirange functions and operators.",
+  "https://www.postgresql.org/docs/16/functions-range.html"
+ ],
+ [
+  "PostgreSQL Global Development Group. PostgreSQL 16 documentation. Transaction isolation, Section 13.2.",
+  "https://www.postgresql.org/docs/16/transaction-iso.html"
+ ],
+ [
+  "Psycopg contributors. Psycopg 3 documentation. Pipeline mode support.",
+  "https://www.psycopg.org/psycopg3/docs/advanced/pipeline.html"
+ ],
+ [
+  "PostgreSQL Global Development Group. PostgreSQL 16 documentation. Index types, Section 11.2.",
+  "https://www.postgresql.org/docs/16/indexes-types.html"
+ ],
+ [
+  "Mytkowicz T, Diwan A, Hauswirth M, Sweeney PF. Producing wrong data without doing anything obviously wrong! In: International Conference on Architectural Support for Programming Languages and Operating Systems. 2009, 265–276.",
+  "10.1145/1508244.1508275"
+ ],
+ [
+  "Kalibera T, Jones R. Rigorous benchmarking in reasonable time. In: International Symposium on Memory Management. 2013, 63–74.",
+  "10.1145/2464157.2464160"
+ ],
+ [
+  "Rice JR. The algorithm selection problem. Advances in Computers. 1976, 15, 65–118.",
+  "10.1016/S0065-2458(08)60520-3"
+ ],
+ [
+  "Kotthoff L. Algorithm selection for combinatorial search problems: A survey. AI Magazine. 2014, 35(3), 48–60.",
+  "10.1609/aimag.v35i3.2460"
+ ],
+ [
+  "Marcus R, Negi P, Mao H, Tatbul N, Alizadeh M, Kraska T. Bao: Making learned query optimization practical. In: ACM SIGMOD International Conference on Management of Data. 2021, 1275–1288.",
+  "10.1145/3448016.3452838"
+ ],
+ [
+  "Vaidya K, Dutt A, Narasayya V, Chaudhuri S. Leveraging query logs and machine learning for parametric query optimization. Proceedings of the VLDB Endowment. 2021, 15(3), 401–413.",
+  "10.14778/3494124.3494126"
+ ],
+ [
+  "Doshi L, Zhuang V, Jain G, Marcus R, Huang H, Altinbüken D, Brevdo E, Fraser C. Kepler: Robust learning for parametric query optimization. Proceedings of the ACM on Management of Data. 2023, 1(1), 1–25.",
+  "10.1145/3588963"
+ ],
+ [
+  "Zhu R, Chen W, Ding B, Chen X, Pfadler A, Wu Z, Zhou J. Lero: A learning-to-rank query optimizer. Proceedings of the VLDB Endowment. 2023, 16(6), 1466–1479.",
+  "10.14778/3583140.3583160"
+ ],
+ [
+  "Heinrich R, Luthra M, Wehrstein J, Kornmayer H, Binnig C. How good are learned cost models, really? Insights from query optimization tasks. Proceedings of the ACM on Management of Data. 2025, 3(3), 1–27.",
+  "10.1145/3725309"
+ ],
+ [
+  "Sverdrup E, Kanodia A, Zhou Z, Athey S, Wager S. policytree: Policy learning via doubly robust empirical welfare maximization over trees. Journal of Open Source Software. 2020, 5(50), 2232.",
+  "10.21105/joss.02232"
+ ],
+ [
+  "Wang Z, Zhou Z, Yang Y, Ding H, Hu G, Ding D, Tang C, Chen H, Li J. WeTune: Automatic discovery and verification of query rewrite rules. In: ACM SIGMOD International Conference on Management of Data. 2022, 94–107.",
+  "10.1145/3514221.3526125"
+ ],
+ [
+  "Bai Q, Alsudais S, Li C. QueryBooster: Improving SQL performance using middleware services for human-centered query rewriting. Proceedings of the VLDB Endowment. 2023, 16(11), 2911–2924.",
+  "10.14778/3611479.3611497"
+ ],
+ [
+  "Liu J, Mozafari B. GenRewrite: Query rewriting via large language models. Proceedings of the ACM on Management of Data. 2026, 4(1), 1–26.",
+  "10.1145/3786684"
+ ],
+ [
+  "Anneser C, Tatbul N, Cohen D, Xu Z, Pandian P, Laptev N, Marcus R. AutoSteer: Learned query optimization for any SQL database. Proceedings of the VLDB Endowment. 2023, 16(12), 3515–3527.",
+  "10.14778/3611540.3611544"
+ ],
+ [
+  "Ding B, Zhu R, Zhou J. Learned query optimizers. Foundations and Trends in Databases. 2024, 13(4), 250–310.",
+  "10.1561/1900000082"
+ ],
+ [
+  "City of Winnipeg. Pool Facility Usage. Winnipeg Open Data, dataset j4s8-s9ap. Accessed 26 December 2026.",
+  "https://data.winnipeg.ca/d/j4s8-s9ap"
+ ],
+ [
+  "Chicago Park District. Chicago Park District - Outdoor Event Permits. Chicago Data Portal, dataset pk66-w54g. Accessed 26 December 2026.",
+  "https://data.cityofchicago.org/d/pk66-w54g"
+ ]
+]
